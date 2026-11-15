@@ -1,0 +1,57 @@
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+body {
+  margin: 0;
+}
+
+.leva .leva-row {
+  margin-bottom: 0.75rem;
+}
+
+.leva .leva-row:last-child {
+  margin-bottom: 0;
+}
+
+.leva .leva-button {
+  padding: 0.55rem 0.9rem;
+}
+
+/* Map video overlay styles */
+.video-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 100;
+}
+
+.video-modal {
+  position: relative;
+  /* shorter modal height */
+  max-width: 55vw;
+  max-height: 50vh;
+  width: min(55vw, 720px);
+  height: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  border-radius: 10px;
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-modal video {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* remove closed button rules since X button is gone */
